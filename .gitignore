@@ -1,0 +1,87 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.pytest-tmp/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.hypothesis/
+
+# Python packaging/build artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+conda-meta/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter/editor/system noise
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Test and coverage outputs
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Experiment data artifacts
+data/raw/
+data/train_val/
+data/processed/
+
+# Tokenizer and training outputs
+trained_tokenizers/
+outputs/
+runs/
+wandb/
+tensorboard/
+
+# origin repos
+repos/
+
+# codex auto test
+tests/
+
+# Model checkpoints and generated tensor artifacts
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.model
+*.vocab
+*.npy
+*.npz
+*.onnx
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Local Codex/agent scratch state
+.agents/
+.codex/

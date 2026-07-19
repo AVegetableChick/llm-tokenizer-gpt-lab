@@ -1,0 +1,31 @@
+data:
+  artifact_name: shakespeare_bpe_2305
+  processed_dir: null
+
+output:
+  out_root: null
+  run_name: shakespeare_bpe_2305_4layer_2000iter_bs64
+
+model:
+  block_size: 128
+  n_layer: 4
+  n_head: 4
+  n_embd: 256
+  dropout: 0.1
+  bias: true
+
+train:
+  max_iters: 2000
+  eval_interval: 50
+  eval_iters: 20
+  save_interval: 100
+  max_checkpoints: 3
+  log_interval: 50
+  batch_size: 64
+  learning_rate: 0.0005
+  weight_decay: 0.1
+  beta1: 0.9
+  beta2: 0.95
+  grad_clip: 1.0
+  device: cuda
+  dtype: bfloat16

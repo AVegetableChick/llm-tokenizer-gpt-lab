@@ -1,0 +1,29 @@
+﻿# Core numerical / training stack
+numpy>=1.24
+torch>=2.0
+PyYAML>=6.0
+
+# Tokenizers and LLM utilities
+tiktoken>=0.5
+regex>=2023.0.0
+transformers>=4.35
+datasets>=2.14
+
+# nanoGPT logging / progress
+wandb>=0.15
+tqdm>=4.65
+tensorboard>=2.14
+
+# Experiment notebooks and analysis
+jupyter>=1.0
+ipykernel>=6.0
+matplotlib>=3.7
+pandas>=2.0
+
+# Tests
+pytest>=7.0
+
+# Note: for a specific NVIDIA CUDA build of PyTorch, install torch from
+# https://pytorch.org/get-started/locally/ first, then install the rest with:
+# pip install -r requirements.txt
+requests>=2.31
